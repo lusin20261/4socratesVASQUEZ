@@ -1,0 +1,35 @@
+print("===========================")
+print("BIENVENIDO A MI CALCULADORA")
+print("===========================")
+
+
+while True:
+    print("")
+    print("1. Sumar")
+    print("2. Restar")
+    print("3. Salir")
+    print("----------------------------")
+
+
+    opcion=input("Elige una occión: ")
+
+
+    if opcion =="1":
+        num1 = input("Ingresa el primer número: ")
+        num1=int(num1)
+        num2=input("Ingresa el segundo número: ")
+        num2=int(num2)
+        print("El resultado de la suma:",num1+num2)
+
+
+    elif opcion="2":
+        num1=input("Ingresa el primer número: ")
+        num1=int(num2)
+        num2=input("Ingresa el primer número: ")
+        num2=int(num2)
+        print ("El resultado de la resta:",num1-num2)
+
+    elif opcion="3":
+        print("opcion incorecta inicia nuevamente: ")
+
+print =("gracias por escucharme")
