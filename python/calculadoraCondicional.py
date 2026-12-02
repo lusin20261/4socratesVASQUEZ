@@ -14,7 +14,7 @@ while True:
     opcion=input("Elige una occión: ")
 
 
-    if opcion =="1":
+    if opcion == "1":
         num1 = input("Ingresa el primer número: ")
         num1=int(num1)
         num2=input("Ingresa el segundo número: ")
@@ -22,14 +22,25 @@ while True:
         print("El resultado de la suma:",num1+num2)
 
 
-    elif opcion="2":
+
+    elif opcion == "2":
         num1=input("Ingresa el primer número: ")
-        num1=int(num2)
+        num1=int(num1)
         num2=input("Ingresa el primer número: ")
         num2=int(num2)
         print ("El resultado de la resta:",num1-num2)
 
-    elif opcion="3":
-        print("opcion incorecta inicia nuevamente: ")
+    elif opcion == "3":     
 
-print =("gracias por escucharme")
+        print("opcion incorecta inicia nuevamente: ")
+        break
+
+
+    else:
+        print("opccion incorrecta. intenta")
+
+
+
+print("===========================================")
+print("        gracias por escucharme             ")
+print("===========================================")
