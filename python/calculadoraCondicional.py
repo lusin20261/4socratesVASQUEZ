@@ -5,8 +5,8 @@ print("===========================")
 
 while True:
     print("")
-    print("1. Sumar")
-    print("2. Restar")
+    print("1. multiplicacion")
+    print("2. dividir")
     print("3. Salir")
     print("----------------------------")
 
@@ -19,7 +19,7 @@ while True:
         num1=int(num1)
         num2=input("Ingresa el segundo número: ")
         num2=int(num2)
-        print("El resultado de la suma:",num1+num2)
+        print("El resultado de la multiplicacion:",num1*num2)
 
 
 
@@ -28,7 +28,7 @@ while True:
         num1=int(num1)
         num2=input("Ingresa el primer número: ")
         num2=int(num2)
-        print ("El resultado de la resta:",num1-num2)
+        print ("El resultado de la divicion:",num1/num2)
 
     elif opcion == "3":     
 
